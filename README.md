@@ -1,6 +1,6 @@
 # My ITOL Vault
 
-A multi-page digital diary built with **HTML, CSS and JavaScript**. The layout follows the provided wireframes. The content is my own: it is where I write about my work as a software tester at HOO, helping businesses build and launch websites and apps, and my move into AI engineering. Entries are saved with `localStorage`, so they are still there after the browser is closed.
+A multi-page digital diary built with **HTML, CSS and JavaScript**. The layout follows the provided wireframes. The content is my own: I graduated in Software Engineering in 2025, and this is where I write about my work as a software tester at HOO, helping businesses build and launch websites and apps, and my move into AI engineering. Entries are saved with `localStorage`, so they are still there after the browser is closed.
 
 - `index.html`: **Daily Reflections**, my 5 most recent entries in a grid
 - `new-entry.html`: **New Entry**, the editor for writing a reflection
@@ -75,7 +75,7 @@ The vault (`vault.js`) does the same thing **without** `.slice(0, 5)`, so every 
 
 ### Starter entries
 
-The first time the app is opened, `localStorage.getItem('entries')` returns `null`. In that case `storage.js` saves seven starter entries about my journey (testing at HOO, getting business websites and apps ready to launch, the Tailwind z-index bug, and why I'm moving into AI engineering), so the vault isn't empty. After that, only my own saved entries are used.
+The first time the app is opened, `localStorage.getItem('entries')` returns `null`. In that case `storage.js` saves eight starter entries about my journey (my degree, testing at HOO, getting business websites and apps ready to launch, the Tailwind z-index bug, and why I'm moving into AI engineering), so the vault isn't empty. After that, only my own saved entries are used.
 
 To start again from the beginning, open the browser console and run `localStorage.removeItem('entries')`.
 

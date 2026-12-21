@@ -13,6 +13,14 @@ const STORAGE_KEY = "entries";
 // They are listed oldest first, because new entries are added to the end with push().
 const starterEntries = [
   {
+    id: 8,
+    date: "2026-09-01T10:00:00",
+    title: "What my Software Engineering degree really taught me",
+    body: "I graduated in Software Engineering in 2025. Looking back, the most useful things were not one language or framework. They were requirements, design, testing and working in a team across the whole software lifecycle.\n\nThat foundation is why I can talk to developers, designers and business owners in their own language, and why testing came so naturally to me.",
+    tags: ["Career", "Thoughtful"],
+    isPrivate: false
+  },
+  {
     id: 1,
     date: "2026-09-14T09:00:00",
     title: "Testing at HOO: thinking like the user",
@@ -47,24 +55,24 @@ const starterEntries = [
   {
     id: 5,
     date: "2026-12-07T20:15:00",
-    title: "Learning Tailwind the hard way",
-    body: "On my portfolio, the text on my featured card disappeared. The grayscale filter on the image made the browser paint it above the text.\n\nAdding z-10 to the text fixed it. One class, two hours of searching. I debugged it the way I test anything at work: change one thing, check again.",
-    tags: ["Coding", "Challenge"],
+    title: "Debugging a stacking context in Tailwind",
+    body: "On my portfolio, the text on a featured card vanished. The cause: the grayscale filter on the image creates a new stacking context, so the browser painted the image above the text.\n\nA single z-10 on the text layer fixed it. I approached it the same way I isolate any bug at work: reproduce it, change one variable, confirm the fix.",
+    tags: ["Coding", "Debugging"],
     isPrivate: false
   },
   {
     id: 6,
     date: "2026-12-21T12:00:00",
-    title: "Today JavaScript clicked",
-    body: "I built a to-do list, a calculator and an image gallery in one day. Arrays stopped feeling like magic once I could see them change on the page.\n\npush() adds, splice() removes, and a loop draws everything again. That is most of an app.",
-    tags: ["Coding", "Win"],
+    title: "Going back to vanilla JavaScript",
+    body: "Today I built a to-do list, a calculator and an image gallery with no frameworks at all. Sharpening the fundamentals (DOM, state in arrays, events) makes me better at both building and testing.\n\nWhen I know exactly how a page updates its state, I know exactly where it is likely to break.",
+    tags: ["Coding", "Websites"],
     isPrivate: false
   },
   {
     id: 7,
     date: "2026-12-21T16:00:00",
     title: "Why I'm moving into AI engineering",
-    body: "Testing taught me to ask: what could go wrong, and how do we know it works? AI systems need exactly that thinking. Their answers change, so testing them well matters even more.\n\nMy plan: get strong at JavaScript, then Python and APIs, and start building small AI tools that help businesses the way my testing does now. The tester in me is not going anywhere. It is coming with me.",
+    body: "My degree gave me the engineering foundations. Testing taught me to ask: what could go wrong, and how do we prove it works? AI systems need exactly that thinking. Their output is not fixed, so evaluating and testing them well matters even more.\n\nMy next step is building AI-powered features for businesses: working with LLM APIs, designing how they are evaluated, and shipping them with the same quality bar I hold as a tester.",
     tags: ["AI", "Thoughtful"],
     isPrivate: false
   }
