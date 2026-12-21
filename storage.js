@@ -14,22 +14,30 @@ const STORAGE_KEY = "entries";
 const starterEntries = [
   {
     id: 1,
-    date: "2026-10-06T09:00:00",
-    title: "First week as a tester at HOO",
-    body: "Everything was new: the app, the team, the tools. I spent the first days just using the app like a normal user, then started writing my first test cases.\n\nThe biggest lesson so far: never assume something works because it worked yesterday. Test it again.",
+    date: "2026-09-14T09:00:00",
+    title: "Testing at HOO: thinking like the user",
+    body: "My job at HOO is to find the problems before our users do. I test new features on web and mobile, write test cases and report bugs to the developers before each release.\n\nThe biggest lesson: never assume something works because it worked yesterday. Test it again.",
     tags: ["Testing", "HOO"],
     isPrivate: false
   },
   {
     id: 2,
-    date: "2026-10-27T18:30:00",
-    title: "My first web page from scratch",
-    body: "I built my personal profile page with forms and an iframe. It was simple, but every line was mine.\n\nIt felt strange to be on the other side. I usually look for what is broken. Today I was the one who could break things.",
-    tags: ["Coding", "ITOL"],
+    date: "2026-10-12T17:30:00",
+    title: "Helping a business get its website ready to launch",
+    body: "Before a website goes live, I go through it like a customer would. Every form, every link, every button, on phones, tablets and desktops.\n\nThe owner does not care about code. They care that a customer can find them, contact them and pay them. That is what I test for.",
+    tags: ["Websites", "Testing"],
     isPrivate: false
   },
   {
     id: 3,
+    date: "2026-11-02T18:00:00",
+    title: "Bugs are cheaper before launch",
+    body: "Testing a business's new app this month reminded me why QA matters. A bug found before release takes minutes to fix. The same bug found by customers costs reviews, trust and money.\n\nGood testing is not about slowing a team down. It helps them launch with confidence.",
+    tags: ["Apps", "Testing"],
+    isPrivate: false
+  },
+  {
+    id: 4,
     date: "2026-11-16T17:45:00",
     title: "Why clear bug reports matter",
     body: "A bug report is only useful if someone else can follow it. Steps to reproduce, what I expected, what actually happened, and a screenshot.\n\nWhen I write it clearly, the developers fix it faster and nobody has to come back and ask me questions.",
@@ -37,27 +45,27 @@ const starterEntries = [
     isPrivate: false
   },
   {
-    id: 4,
+    id: 5,
     date: "2026-12-07T20:15:00",
     title: "Learning Tailwind the hard way",
-    body: "On my portfolio, the text on my featured card disappeared. The grayscale filter on the image made the browser paint it above the text.\n\nAdding z-10 to the text fixed it. One class, two hours of searching. I tested it the way I would test anything at work: change one thing, check again.",
+    body: "On my portfolio, the text on my featured card disappeared. The grayscale filter on the image made the browser paint it above the text.\n\nAdding z-10 to the text fixed it. One class, two hours of searching. I debugged it the way I test anything at work: change one thing, check again.",
     tags: ["Coding", "Challenge"],
     isPrivate: false
   },
   {
-    id: 5,
+    id: 6,
     date: "2026-12-21T12:00:00",
-    title: "Today JavaScript finally clicked",
+    title: "Today JavaScript clicked",
     body: "I built a to-do list, a calculator and an image gallery in one day. Arrays stopped feeling like magic once I could see them change on the page.\n\npush() adds, splice() removes, and a loop draws everything again. That is most of an app.",
     tags: ["Coding", "Win"],
     isPrivate: false
   },
   {
-    id: 6,
+    id: 7,
     date: "2026-12-21T16:00:00",
-    title: "Thinking like a tester while I code",
-    body: "When I write code now, I already think about how to break it. What if the input is empty? What if someone clicks twice?\n\nTesting has made me a more careful developer. I want to keep both skills.",
-    tags: ["Thoughtful", "Testing"],
+    title: "Why I'm moving into AI engineering",
+    body: "Testing taught me to ask: what could go wrong, and how do we know it works? AI systems need exactly that thinking. Their answers change, so testing them well matters even more.\n\nMy plan: get strong at JavaScript, then Python and APIs, and start building small AI tools that help businesses the way my testing does now. The tester in me is not going anywhere. It is coming with me.",
+    tags: ["AI", "Thoughtful"],
     isPrivate: false
   }
 ];

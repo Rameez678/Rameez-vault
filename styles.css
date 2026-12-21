@@ -167,9 +167,34 @@ button {
 
 .page-intro p {
   margin-top: 10px;
-  max-width: 480px;
+  max-width: 560px;
   color: var(--ash);
   font-size: 0.95rem;
+}
+
+/* Skills list under the home intro (Flexbox) */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+  list-style: none;
+}
+
+.skill {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #3d3d3d;
+}
+
+.skill-next {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
 }
 
 .entry-count {
