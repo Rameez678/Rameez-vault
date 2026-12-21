@@ -34,36 +34,13 @@
     <section class="page-intro">
       <h1>My Vault</h1>
       <p>Every entry I have written, from my first week of testing at HOO to my latest line of JavaScript. A record of who I was and who I am becoming as a developer.</p>
-      <span class="entry-count" id="entryCount">2 entries</span>
+      <span class="entry-count" id="entryCount"></span>
     </section>
 
     <!-- ===== ALL ENTRIES (full-width rows) ===== -->
     <section class="vault-list" id="vaultList">
 
-      <!-- Hard-coded rows to test the layout -->
-      <article class="vault-row">
-        <div class="row-top">
-          <div class="row-meta">
-            <span class="date">December 21, 2026</span>
-            <div class="tags"><span class="tag">Coding</span><span class="tag">Win</span></div>
-          </div>
-          <button type="button" class="menu-btn" aria-label="Entry options">&middot;&middot;&middot;</button>
-        </div>
-        <h2>Today JavaScript finally clicked</h2>
-        <p class="excerpt">I built a to-do list, a calculator and an image gallery in one day. Arrays stopped feeling like magic once I could see them change on the page...</p>
-      </article>
-
-      <article class="vault-row">
-        <div class="row-top">
-          <div class="row-meta">
-            <span class="date">October 6, 2026</span>
-            <div class="tags"><span class="tag">Testing</span><span class="tag">HOO</span></div>
-          </div>
-          <button type="button" class="menu-btn" aria-label="Entry options">&middot;&middot;&middot;</button>
-        </div>
-        <h2>First week as a tester at HOO</h2>
-        <p class="excerpt">Everything was new: the app, the team, the tools. I wrote my first test cases this week...</p>
-      </article>
+      <!-- Rows are added here by vault.js -->
 
     </section>
 
@@ -81,5 +58,7 @@
     </div>
   </footer>
 
+  <script src="storage.js"></script>
+  <script src="vault.js"></script>
 </body>
 </html>
