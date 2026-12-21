@@ -1,4 +1,6 @@
-# My ITOL Vault
+# Rameez's Vault
+
+*Built for the ITOL "My ITOL Vault" JavaScript project brief.*
 
 A multi-page digital diary built with **HTML, CSS and JavaScript**. The layout follows the provided wireframes. The content is my own. I'm a Software Engineering graduate and software tester. This is where I write about testing at HOO, building websites and apps for businesses (including a full networking app and an e-commerce site with a hybrid recommendation engine), and my move into AI engineering. Entries are saved with `localStorage`, so they are still there after the browser is closed.
 
