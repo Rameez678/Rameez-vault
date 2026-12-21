@@ -11,7 +11,7 @@ const STORAGE_KEY = "entries";
 // The version of the starter entries below.
 // When I change the starter entries, I add 1 to this number so that
 // browsers which saved the old ones get the new ones automatically.
-const STARTER_VERSION = 3;
+const STARTER_VERSION = 4;
 
 // A few starter entries about my own journey, shown the first
 // time the app is opened so the vault is not empty.
@@ -70,17 +70,17 @@ const starterEntries = [
   {
     id: 7,
     date: "2026-12-07T20:15:00",
-    title: "Debugging a stacking context in Tailwind",
-    body: "On my portfolio, the text on a featured card vanished. The cause: the grayscale filter on the image creates a new stacking context, so the browser painted the image above the text.\n\nA single z-10 on the text layer fixed it. I approached it the same way I isolate any bug at work: reproduce it, change one variable, confirm the fix.",
-    tags: ["Coding", "Debugging"],
+    title: "Building a full networking app end to end",
+    body: "I developed a full networking app, from the database design and backend logic through to the interface people actually use. Projects like this are where everything has to connect: relationships between users and their data, authentication and security, performance as the number of users grows, and an interface that stays simple on top of all that complexity.\n\nBuilding it end to end changed how I test. I know where the risky seams are: between the frontend and backend, between devices, and between what a user expects and what the data actually says.",
+    tags: ["Projects", "Apps"],
     isPrivate: false
   },
   {
     id: 8,
     date: "2026-12-21T12:00:00",
-    title: "Why I still build things in plain JavaScript",
-    body: "JavaScript has been one of my main languages since university. Every so often I strip the frameworks away and build small apps in plain JS, like the to-do list, calculator and image gallery I put together today.\n\nFrameworks change every year. The fundamentals (the DOM, state and events) do not. And when I know exactly how a page updates its state, I know exactly where to look when it breaks.",
-    tags: ["Coding", "Websites"],
+    title: "Complex under the hood, simple for the customer",
+    body: "The websites and apps I build for businesses are rarely simple underneath. There are user accounts, integrations with other systems, data flowing between services and admin tools for the business itself.\n\nThe goal is that none of that complexity ever reaches the customer. The business owner should see a product that just works, and their customers should never have to think about how it works. Getting there takes careful design, clean engineering and testing everything twice.",
+    tags: ["Websites", "Apps"],
     isPrivate: false
   },
   {

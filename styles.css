@@ -886,8 +886,20 @@ button {
 
 .work-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+}
+
+/* The featured project takes two columns */
+.work-featured {
+  grid-column: span 2;
+}
+
+/* "Next chapter" card has a dashed border */
+.work-next {
+  background: none;
+  border-style: dashed;
+  border-color: #bdbdba;
 }
 
 .work-card {
@@ -965,6 +977,10 @@ button {
   .hero,
   .work-grid {
     grid-template-columns: 1fr;
+  }
+
+  .work-featured {
+    grid-column: auto;
   }
 
   .hero {
