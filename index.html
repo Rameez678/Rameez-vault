@@ -30,28 +30,84 @@
 
   <main class="container">
 
-    <!-- ===== INTRO ===== -->
-    <section class="page-intro">
-      <h1>Daily Reflections</h1>
-      <p>Hi, I'm Rameez, a Software Engineering graduate (2025) and software tester. I help businesses build and launch websites and apps that work, and I'm now moving into AI engineering. This is where I write about what I build, what I break and what I learn.</p>
+    <!-- ===== INTRO (two-column Grid) ===== -->
+    <section class="page-intro hero">
+      <div>
+        <p class="eyebrow">Software Engineer &middot; Tester &middot; Future AI Engineer</p>
+        <h1>Daily Reflections</h1>
+        <p>I'm Rameez, a Software Engineering graduate and software tester. I help businesses build and launch websites and apps that work, and I'm now moving into AI engineering. This is where I write about what I build, what I break and what I learn.</p>
 
-      <!-- My skills -->
-      <ul class="skills" aria-label="My skills">
-        <li class="skill">Software Engineering Graduate '25</li>
-        <li class="skill">Software Testing &amp; QA</li>
-        <li class="skill">Test Cases &amp; Bug Reports</li>
-        <li class="skill">Websites &amp; Apps</li>
-        <li class="skill">HTML, CSS &amp; Tailwind</li>
-        <li class="skill">JavaScript</li>
-        <li class="skill skill-next">Next: AI Engineering &rarr;</li>
-      </ul>
+        <!-- My skills -->
+        <ul class="skills" aria-label="My skills">
+          <li class="skill">Software Engineering</li>
+          <li class="skill">Testing &amp; QA</li>
+          <li class="skill">Websites &amp; Apps</li>
+          <li class="skill">Recommender Systems</li>
+          <li class="skill">JavaScript</li>
+          <li class="skill">HTML, CSS &amp; Tailwind</li>
+          <li class="skill skill-next">Next: AI Engineering &rarr;</li>
+        </ul>
+      </div>
+
+      <!-- Profile card -->
+      <aside class="profile-card" aria-label="About me">
+        <div class="profile-top">
+          <span class="avatar">R</span>
+          <div>
+            <p class="profile-name">Rameez</p>
+            <p class="profile-role">Software Engineer &amp; Tester</p>
+          </div>
+        </div>
+        <ul class="profile-facts">
+          <li><span>Degree</span>(Bsc)Software Engineering graduate</li>
+          <li><span>Now</span>Testing web &amp; mobile releases at HOO</li>
+          <li><span>Build</span>Websites &amp; apps for businesses</li>
+          <li><span>Proud of</span>An e-commerce site with its own recommendation engine</li>
+        </ul>
+        <p class="status"><span class="status-dot"></span>Currently moving into AI engineering</p>
+      </aside>
     </section>
 
     <!-- ===== 5 MOST RECENT ENTRIES ===== -->
+    <div class="section-head">
+      <h2>Latest Reflections</h2>
+      <a href="vault.html">View all entries &rarr;</a>
+    </div>
     <section class="reflection-grid" id="reflectionGrid">
 
       <!-- Cards are added here by home.js -->
 
+    </section>
+
+    <!-- ===== SELECTED WORK ===== -->
+    <section class="work">
+      <div class="section-head">
+        <h2>Selected Work</h2>
+        <a href="vault.html">Read the full story in my vault &rarr;</a>
+      </div>
+      <div class="work-grid">
+        <a href="vault.html#entry-3" class="work-card work-featured">
+          <p class="work-label">Featured project</p>
+          <h3>E-commerce Website with a Recommendation Engine</h3>
+          <p>A full online shop that tracks user behaviour (views, clicks, basket adds and purchases) and recommends products with a hybrid of content-based and collaborative filtering.</p>
+          <ul class="work-tags">
+            <li>Hybrid recommender</li>
+            <li>Content-based</li>
+            <li>Collaborative filtering</li>
+            <li>Behaviour tracking</li>
+          </ul>
+        </a>
+        <a href="vault.html#entry-4" class="work-card">
+          <p class="work-label">For businesses</p>
+          <h3>Websites &amp; Apps</h3>
+          <p>I build, test and launch websites and apps that help businesses get found, get contacted and get paid.</p>
+        </a>
+        <a href="vault.html#entry-2" class="work-card">
+          <p class="work-label">At HOO</p>
+          <h3>Software Testing &amp; QA</h3>
+          <p>Test cases, clear bug reports and release testing across web and mobile, so users never meet the bugs.</p>
+        </a>
+      </div>
     </section>
 
     <!-- ===== CALL TO ACTION ===== -->
