@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Vault | My ITOL Vault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="logo">My ITOL Vault</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Journal</a></li>
+        <li><a href="vault.html" class="active">Vault</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="new-entry.html" class="btn btn-dark">New Entry</a>
+        <a href="vault.html" class="profile-icon" aria-label="My profile: view all my entries">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M6.2 18.6a7 7 0 0 1 11.6 0"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== INTRO ===== -->
+    <section class="page-intro">
+      <h1>My Vault</h1>
+      <p>Every entry I have written, from my first week of testing at HOO to my latest line of JavaScript. A record of who I was and who I am becoming as a developer.</p>
+      <span class="entry-count" id="entryCount">2 entries</span>
+    </section>
+
+    <!-- ===== ALL ENTRIES (full-width rows) ===== -->
+    <section class="vault-list" id="vaultList">
+
+      <!-- Hard-coded rows to test the layout -->
+      <article class="vault-row">
+        <div class="row-top">
+          <div class="row-meta">
+            <span class="date">December 21, 2026</span>
+            <div class="tags"><span class="tag">Coding</span><span class="tag">Win</span></div>
+          </div>
+          <button type="button" class="menu-btn" aria-label="Entry options">&middot;&middot;&middot;</button>
+        </div>
+        <h2>Today JavaScript finally clicked</h2>
+        <p class="excerpt">I built a to-do list, a calculator and an image gallery in one day. Arrays stopped feeling like magic once I could see them change on the page...</p>
+      </article>
+
+      <article class="vault-row">
+        <div class="row-top">
+          <div class="row-meta">
+            <span class="date">October 6, 2026</span>
+            <div class="tags"><span class="tag">Testing</span><span class="tag">HOO</span></div>
+          </div>
+          <button type="button" class="menu-btn" aria-label="Entry options">&middot;&middot;&middot;</button>
+        </div>
+        <h2>First week as a tester at HOO</h2>
+        <p class="excerpt">Everything was new: the app, the team, the tools. I wrote my first test cases this week...</p>
+      </article>
+
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 My ITOL Vault by Rameez. Designed for reflection.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/Rameez678" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="new-entry.html">Write</a></li>
+        <li><a href="index.html">Journal</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
